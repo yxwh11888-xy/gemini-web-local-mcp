@@ -1,0 +1,22 @@
+# Local config with real paths - never commit
+workspaces.json
+
+# Runtime output
+mcp_server.log
+mcp_tunnel.log
+*.log
+.pid
+.mcp_server.pid
+.mcp_tunnel.pid
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
